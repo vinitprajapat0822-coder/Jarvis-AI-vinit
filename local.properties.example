@@ -1,0 +1,13 @@
+# Example local.properties file
+# Copy this to local.properties and add your API keys
+# DO NOT COMMIT local.properties to version control
+
+sdk.dir=/path/to/android/sdk
+
+# API Keys (add your keys here)
+GEMINI_API_KEY=your_gemini_key_here
+WEATHER_API_KEY=your_weather_key_here
+NEWS_API_KEY=your_news_key_here
+
+# Build Configuration
+BUILD_TYPE=debug
